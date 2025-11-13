@@ -1,0 +1,23 @@
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-9dgder sitelibdir\=./.gem.20251112-28724-9dgder clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-9dgder sitelibdir\=./.gem.20251112-28724-9dgder
+generating websocket_mask-x64-mingw-ucrt.def
+bash.exe: warning: could not find /tmp, please create!
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-9dgder sitelibdir\=./.gem.20251112-28724-9dgder install
+bash.exe: warning: could not find /tmp, please create!
+/usr/bin/install -c -m 0755 websocket_mask.so ./.gem.20251112-28724-9dgder
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-9dgder sitelibdir\=./.gem.20251112-28724-9dgder clean
+bash.exe: warning: could not find /tmp, please create!

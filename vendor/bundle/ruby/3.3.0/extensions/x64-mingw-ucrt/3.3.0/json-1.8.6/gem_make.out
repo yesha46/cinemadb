@@ -1,0 +1,18 @@
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/json-1.8.6/ext/json
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/json-1.8.6/ext/json
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-kyb789 sitelibdir\=./.gem.20251112-28724-kyb789 clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/json-1.8.6/ext/json
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-kyb789 sitelibdir\=./.gem.20251112-28724-kyb789
+make: Nothing to be done for 'all'.
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/json-1.8.6/ext/json
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-kyb789 sitelibdir\=./.gem.20251112-28724-kyb789 install
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/json-1.8.6/ext/json
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-kyb789 sitelibdir\=./.gem.20251112-28724-kyb789 clean
+bash.exe: warning: could not find /tmp, please create!

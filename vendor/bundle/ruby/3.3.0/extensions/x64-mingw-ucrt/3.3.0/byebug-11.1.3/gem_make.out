@@ -1,0 +1,27 @@
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/byebug-11.1.3/ext/byebug
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+creating Makefile
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/byebug-11.1.3/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-6ab9bp sitelibdir\=./.gem.20251112-28724-6ab9bp clean
+bash.exe: warning: could not find /tmp, please create!
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/byebug-11.1.3/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-6ab9bp sitelibdir\=./.gem.20251112-28724-6ab9bp
+generating byebug-x64-mingw-ucrt.def
+bash.exe: warning: could not find /tmp, please create!
+compiling breakpoint.c
+compiling byebug.c
+compiling context.c
+compiling locker.c
+compiling threads.c
+linking shared-object byebug/byebug.so
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/byebug-11.1.3/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-6ab9bp sitelibdir\=./.gem.20251112-28724-6ab9bp install
+bash.exe: warning: could not find /tmp, please create!
+/usr/bin/install -c -m 0755 byebug.so ./.gem.20251112-28724-6ab9bp/byebug
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/byebug-11.1.3/ext/byebug
+make DESTDIR\= sitearchdir\=./.gem.20251112-28724-6ab9bp sitelibdir\=./.gem.20251112-28724-6ab9bp clean
+bash.exe: warning: could not find /tmp, please create!

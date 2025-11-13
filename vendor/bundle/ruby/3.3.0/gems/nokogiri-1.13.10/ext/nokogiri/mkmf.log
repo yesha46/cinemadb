@@ -1,0 +1,203 @@
+append_cflags: checking for whether -std=c99 is accepted as CFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -o conftest.exe -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong conftest.c  -L. -LC:/Ruby33-x64/lib -L. -pipe -s -fstack-protector-strong -Wl,--no-as-needed     -lx64-ucrt-ruby330  -lshell32 -lws2_32 -liphlpapi -limagehlp -lshlwapi -lbcrypt  "
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong  -std=c99 -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cflags: checking for whether -Wno-declaration-after-statement is accepted as CFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong -std=c99  -Wno-declaration-after-statement -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cflags: checking for whether -g is accepted as CFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement  -g -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cflags: checking for whether -Winline is accepted as CFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g  -Winline -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cflags: checking for whether -Wmissing-noreturn is accepted as CFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline  -Wmissing-noreturn -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cppflags: checking for whether  "-Idummypath" is accepted as CPPFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64  -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline -Wmissing-noreturn   "-Idummypath" -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+append_cppflags: checking for whether -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/include is accepted as CPPFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;D:\cinemadb\cinemadb\vendor\bundle\ruby\3.3.0\gems\nokogiri-1.13.10\ports\x64-mingw-ucrt\libiconv\1.16\bin;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64   "-Idummypath" -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline -Wmissing-noreturn  -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/include -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+have_library: checking for gzdopen() in -lz... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;D:\cinemadb\cinemadb\vendor\bundle\ruby\3.3.0\gems\nokogiri-1.13.10\ports\x64-mingw-ucrt\libiconv\1.16\bin;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -o conftest.exe -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64   "-Idummypath" -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/include -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline -Wmissing-noreturn conftest.c  -L. -LC:/Ruby33-x64/lib -LD:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/lib -L. -pipe -s -fstack-protector-strong -Wl,--no-as-needed     -lx64-ucrt-ruby330 -lz  -lshell32 -lws2_32 -liphlpapi -limagehlp -lshlwapi -lbcrypt  "
+checked program was:
+/* begin */
+ 1: #include "ruby.h"
+ 2: 
+ 3: #include <winsock2.h>
+ 4: #include <windows.h>
+ 5: #include <zlib.h>
+ 6: 
+ 7: /*top*/
+ 8: extern int t(void);
+ 9: int main(int argc, char **argv)
+10: {
+11:   if (argc > 1000000) {
+12:     int (* volatile tp)(void)=(int (*)(void))&t;
+13:     printf("%d", (*tp)());
+14:   }
+15: 
+16:   return !!argv[argc];
+17: }
+18: int t(void) { void ((*volatile p)()); p = (void ((*)()))gzdopen; return !p; }
+/* end */
+
+--------------------
+
+append_cppflags: checking for whether -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/libiconv/1.16/include is accepted as CPPFLAGS... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;D:\cinemadb\cinemadb\vendor\bundle\ruby\3.3.0\gems\nokogiri-1.13.10\ports\x64-mingw-ucrt\libiconv\1.16\bin;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64   "-Idummypath" -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/include -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline -Wmissing-noreturn  -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/libiconv/1.16/include -Werror -c conftest.c"
+checked program was:
+/* begin */
+1: #include "ruby.h"
+2: 
+3: #include <winsock2.h>
+4: #include <windows.h>
+5: int main(int argc, char **argv)
+6: {
+7:   return !!argv[argc];
+8: }
+/* end */
+
+--------------------
+
+have_library: checking for iconv_open() in -liconv... -------------------- yes
+
+PATH=".;C:/Ruby33-x64/lib;D:\cinemadb\cinemadb\vendor\bundle\ruby\3.3.0\gems\nokogiri-1.13.10\ports\x64-mingw-ucrt\libiconv\1.16\bin;C:\Ruby33-x64\bin;C:\Ruby33-x64\msys64\ucrt64\bin;C:\Ruby33-x64\msys64\usr\bin;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\HP One Agent;C:\Program Files\Git\cmd;C:\Ruby33-x64\bin;C:\Users\dobar\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\dobar\AppData\Local\Programs\Python\Python312\;C:\Users\dobar\AppData\Local\Programs\Python\Launcher\;C:\Ruby26-x64\bin;C:\Ruby34-x64\bin;C:\Users\dobar\AppData\Local\Microsoft\WindowsApps;C:\Users\dobar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\heroku\bin;c:\Users\dobar\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand" "gcc -o conftest.exe -IC:/Ruby33-x64/include/ruby-3.3.0/x64-mingw-ucrt -IC:/Ruby33-x64/include/ruby-3.3.0/ruby/backward -IC:/Ruby33-x64/include/ruby-3.3.0 -I.  -DFD_SETSIZE=2048 -D_WIN32_WINNT=0x0600 -D__MINGW_USE_VC2005_COMPAT -D_FILE_OFFSET_BITS=64   "-Idummypath" -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/include -ID:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/libiconv/1.16/include -O3 -fno-fast-math -fstack-protector-strong -std=c99 -Wno-declaration-after-statement -g -Winline -Wmissing-noreturn conftest.c  -L. -LC:/Ruby33-x64/lib -LD:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/libiconv/1.16/lib -LD:/cinemadb/cinemadb/vendor/bundle/ruby/3.3.0/gems/nokogiri-1.13.10/ports/x64-mingw-ucrt/zlib/1.2.13/lib -L. -pipe -s -fstack-protector-strong -Wl,--no-as-needed    -lz  -lx64-ucrt-ruby330 -liconv -lz  -lshell32 -lws2_32 -liphlpapi -limagehlp -lshlwapi -lbcrypt  "
+checked program was:
+/* begin */
+ 1: #include "ruby.h"
+ 2: 
+ 3: #include <winsock2.h>
+ 4: #include <windows.h>
+ 5: #include <iconv.h>
+ 6: 
+ 7: /*top*/
+ 8: extern int t(void);
+ 9: int main(int argc, char **argv)
+10: {
+11:   if (argc > 1000000) {
+12:     int (* volatile tp)(void)=(int (*)(void))&t;
+13:     printf("%d", (*tp)());
+14:   }
+15: 
+16:   return !!argv[argc];
+17: }
+18: int t(void) { void ((*volatile p)()); p = (void ((*)()))iconv_open; return !p; }
+/* end */
+
+--------------------
+
