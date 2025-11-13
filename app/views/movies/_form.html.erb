@@ -1,0 +1,54 @@
+<%= form_with(model: @movie, local: true, html: { class: 'movie-form needs-validation', novalidate: true }) do |f| %>
+  <% if @movie.errors.any? %>
+    <div class="alert alert-warning border-start border-4 border-warning">
+      <h5><i class="bi bi-exclamation-diamond-fill"></i> <%= pluralize(@movie.errors.count, "issue") %> prevented saving:</h5>
+      <ul>
+        <% @movie.errors.full_messages.each do |msg| %>
+          <li><%= msg %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="p-4 mb-4 bg-white shadow-sm rounded">
+    <h4 class="mb-3"><i class="bi bi-film"></i> Movie Information</h4>
+
+    <div class="mb-3">
+      <%= f.label :title, class: 'form-label fw-bold' do %>
+        <i class="bi bi-tag-fill"></i> Movie Title <span class="text-danger">*</span>
+      <% end %>
+      <%= f.text_field :title, class: 'form-control form-control-lg', placeholder: 'Enter movie title', required: true %>
+    </div>
+
+    <div class="mb-3">
+      <%= f.label :rating, class: 'form-label fw-bold' do %>
+        <i class="bi bi-star-fill"></i> Movie Rating
+      <% end %>
+      <%= f.select :rating,
+          options_for_select(['G', 'PG', 'PG-13', 'R', 'NC-17'], @movie.rating),
+          { prompt: 'Choose rating' },
+          { class: 'form-select' } %>
+    </div>
+
+    <div class="mb-3">
+      <%= f.label :description, class: 'form-label fw-bold' do %>
+        <i class="bi bi-card-text"></i> Description
+      <% end %>
+      <%= f.text_area :description, class: 'form-control', rows: 4, placeholder: 'Write a short description...' %>
+    </div>
+
+    <div class="mb-3">
+      <%= f.label :release_date, class: 'form-label fw-bold' do %>
+        <i class="bi bi-calendar-event-fill"></i> Release Date
+      <% end %>
+      <%= f.date_select :release_date,
+          { start_year: 1900, end_year: Date.today.year + 5, include_blank: true },
+          { class: 'form-select d-inline-block', style: 'width: auto;' } %>
+    </div>
+
+    <div class="d-flex justify-content-start gap-3 mt-3">
+      <%= f.submit 'Save Movie', class: 'btn btn-success btn-lg' %>
+      <%= link_to 'Cancel', movies_path, class: 'btn btn-outline-secondary btn-lg' %>
+    </div>
+  </div>
+<% end %>

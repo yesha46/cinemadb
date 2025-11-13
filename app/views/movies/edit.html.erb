@@ -1,0 +1,15 @@
+<div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center mb-4">
+  <h2 class="text-primary mb-3 mb-md-0"><i class="bi bi-pencil-square"></i> Edit Movie Details</h2>
+  <div class="d-flex gap-2">
+    <%= link_to @movie, class: 'btn btn-outline-success' do %>
+      <i class="bi bi-eye-fill"></i> View
+    <% end %>
+    <%= link_to movies_path, class: 'btn btn-outline-secondary' do %>
+      <i class="bi bi-arrow-left-circle-fill"></i> Back to List
+    <% end %>
+  </div>
+</div>
+
+<div class="bg-light p-4 rounded shadow-sm">
+  <%= render 'form' %>
+</div>

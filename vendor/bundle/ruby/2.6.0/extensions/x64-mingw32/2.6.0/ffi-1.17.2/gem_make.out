@@ -1,0 +1,161 @@
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c
+C:/Ruby26-x64/bin/ruby.exe -I C:/Ruby26-x64/lib/ruby/site_ruby/2.6.0 -r ./siteconf20251111-15172-14xly44.rb extconf.rb
+checking for ffi.h... no
+checking for ffi.h in /usr/local/include,/usr/include/ffi,/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/ffi,/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/ffi... no
+checking for whether -Wl,--exclude-libs,ALL is accepted as LDFLAGS... yes
+checking for rb_gc_mark_movable()... no
+checking for whether -pthread is accepted as LDFLAGS... yes
+creating extconf.h
+creating Makefile
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c
+make "DESTDIR=" clean
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c
+make "DESTDIR="
+generating ffi_c-x64-mingw32.def
+Configuring libffi
+make -C "/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32"
+make[1]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make  all-recursive
+make[2]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+Making all in include
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/include'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/include'
+Making all in testsuite
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/testsuite'
+Making all in man
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/man'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/man'
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/prep_cif.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/prep_cif.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/prep_cif.c -o src/prep_cif.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/types.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/types.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/types.c -o src/types.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/raw_api.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/raw_api.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/raw_api.c -o src/raw_api.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/java_raw_api.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c -o src/java_raw_api.o
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c: In function 'ffi_java_raw_call':
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:317:3: warning: 'ffi_java_raw_to_ptrarray' is deprecated [-Wdeprecated-declarations]
+  317 |   ffi_java_raw_to_ptrarray (cif, raw, avalue);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:76:1: note: declared here
+   76 | ffi_java_raw_to_ptrarray (ffi_cif *cif, ffi_java_raw *raw, void **args)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c: In function 'ffi_java_translate_args':
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:328:3: warning: 'ffi_java_raw_size' is deprecated [-Wdeprecated-declarations]
+  328 |   ffi_java_raw *raw = (ffi_java_raw*)alloca (ffi_java_raw_size (cif));
+      |   ^~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:45:1: note: declared here
+   45 | ffi_java_raw_size (ffi_cif *cif)
+      | ^~~~~~~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:331:3: warning: 'ffi_java_ptrarray_to_raw' is deprecated [-Wdeprecated-declarations]
+  331 |   ffi_java_ptrarray_to_raw (cif, avalue, raw);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:157:1: note: declared here
+  157 | ffi_java_ptrarray_to_raw (ffi_cif *cif, void **args, ffi_java_raw *raw)
+      | ^~~~~~~~~~~~~~~~~~~~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c: In function 'ffi_prep_java_raw_closure':
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:369:3: warning: 'ffi_prep_java_raw_closure_loc' is deprecated [-Wdeprecated-declarations]
+  369 |   return ffi_prep_java_raw_closure_loc (cl, cif, fun, user_data, cl);
+      |   ^~~~~~
+D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/java_raw_api.c:337:1: note: declared here
+  337 | ffi_prep_java_raw_closure_loc (ffi_java_raw_closure* cl,
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/closures.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/closures.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/closures.c -o src/closures.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/tramp.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/tramp.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/tramp.c -o src/tramp.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src   -Wall  -fexceptions -c -o src/x86/ffiw64.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/x86/ffiw64.c
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -Wall -fexceptions -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/x86/ffiw64.c -o src/x86/ffiw64.o
+/bin/sh ./libtool  --tag=CC   --mode=compile x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src  -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src  -c -o src/x86/win64.lo /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/x86/win64.S
+libtool: compile:  x86_64-w64-mingw32-gcc -DHAVE_CONFIG_H -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -I. -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/include -Iinclude -I/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src -c /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/src/x86/win64.S -o src/x86/win64.o
+/bin/sh ./libtool  --tag=CC   --mode=link x86_64-w64-mingw32-gcc  -Wall  -fexceptions   -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: rm -fr  .libs/libffi_convenience.a(D)
+libtool: link: ar cr .libs/libffi_convenience.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi_convenience.a
+libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && cp -pR "../libffi_convenience.la" "libffi_convenience.la" )
+/bin/sh ./libtool  --tag=CC   --mode=link x86_64-w64-mingw32-gcc  -Wall  -fexceptions -no-undefined -version-info `grep -v '^#' /d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi/libtool-version`   -no-undefined -bindir "/mingw64/bin"  -o libffi.la -rpath /mingw64/lib/../lib src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/x86/ffiw64.lo src/x86/win64.lo 
+libtool: link: ar cr .libs/libffi.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/x86/ffiw64.o src/x86/win64.o
+libtool: link: ranlib .libs/libffi.a
+libtool: link: ( cd ".libs" && rm -f "libffi.la" && cp -pR "../libffi.la" "libffi.la" )
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make[2]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make[1]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+compiling AbstractMemory.c
+compiling ArrayType.c
+compiling Buffer.c
+compiling Call.c
+compiling ClosurePool.c
+compiling DynamicLibrary.c
+compiling Function.c
+compiling FunctionInfo.c
+compiling LastError.c
+compiling LongDouble.c
+compiling MappedType.c
+compiling MemoryPointer.c
+compiling MethodHandle.c
+compiling Platform.c
+compiling Pointer.c
+compiling Struct.c
+compiling StructByValue.c
+compiling StructLayout.c
+compiling Thread.c
+compiling Type.c
+compiling Types.c
+compiling Variadic.c
+compiling ffi.c
+linking shared-object ffi_c.so
+
+current directory: D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c
+make "DESTDIR=" install
+make -C "/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32"
+make[1]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make  all-recursive
+make[2]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+Making all in include
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/include'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/include'
+Making all in testsuite
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/testsuite'
+Making all in man
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/man'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32/man'
+make[3]: Entering directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make[3]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make[2]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+make[1]: Leaving directory '/d/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/ffi-1.17.2/ext/ffi_c/libffi-x64-mingw32'
+compiling AbstractMemory.c
+compiling ArrayType.c
+compiling Buffer.c
+compiling Call.c
+compiling ClosurePool.c
+compiling DynamicLibrary.c
+compiling Function.c
+compiling FunctionInfo.c
+compiling LastError.c
+compiling LongDouble.c
+compiling MappedType.c
+compiling MemoryPointer.c
+compiling MethodHandle.c
+compiling Platform.c
+compiling Pointer.c
+compiling Struct.c
+compiling StructByValue.c
+compiling StructLayout.c
+compiling Thread.c
+compiling Type.c
+compiling Types.c
+compiling Variadic.c
+compiling ffi.c
+linking shared-object ffi_c.so
+/usr/bin/install -c -m 0755 ffi_c.so ./.gem.20251111-15172-1d0264a

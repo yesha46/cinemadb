@@ -1,0 +1,33 @@
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="fw-bold text-dark"><%= @movie.title %></h2>
+    <div>
+      <%= link_to edit_movie_path(@movie), class: 'btn btn-outline-primary me-2' do %>
+        <i class="bi bi-pencil-square"></i> Edit
+      <% end %>
+      <%= link_to movies_path, class: 'btn btn-secondary' do %>
+        <i class="bi bi-arrow-left"></i> Back
+      <% end %>
+    </div>
+  </div>
+
+  <div class="bg-light p-4 rounded shadow-sm">
+    <p>
+      <strong>Rating:</strong>
+      <span class="badge 
+        <%= case @movie.rating
+            when 'G' then 'bg-success'
+            when 'PG' then 'bg-info'
+            when 'PG-13' then 'bg-warning text-dark'
+            when 'R' then 'bg-danger'
+            when 'NC-17' then 'bg-secondary'
+            else 'bg-light text-dark'
+        end %>">
+        <%= @movie.rating %>
+      </span>
+    </p>
+
+    <p><strong>Description:</strong> <%= @movie.description.present? ? @movie.description : "No description provided" %></p>
+    <p><strong>Release Date:</strong> <%= @movie.release_date.strftime("%b %d, %Y") if @movie.release_date %></p>
+  </div>
+</div>

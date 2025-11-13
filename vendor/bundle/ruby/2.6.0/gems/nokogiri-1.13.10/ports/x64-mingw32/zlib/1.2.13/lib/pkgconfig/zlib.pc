@@ -1,0 +1,13 @@
+prefix=/usr/local
+exec_prefix=/usr/local
+libdir=D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/nokogiri-1.13.10/ports/x64-mingw32/zlib/1.2.13/lib
+sharedlibdir=D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/nokogiri-1.13.10/ports/x64-mingw32/zlib/1.2.13/lib
+includedir=D:/cinemadb/cinemadb/vendor/bundle/ruby/2.6.0/gems/nokogiri-1.13.10/ports/x64-mingw32/zlib/1.2.13/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

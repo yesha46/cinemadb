@@ -1,0 +1,129 @@
+body {
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header / Navbar */
+.navbar {
+  background: linear-gradient(90deg, #7f7fd5 0%, #86a8e7 50%, #91eae4 100%);
+  color: white;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.6rem;
+  color: white !important;
+}
+
+.navbar a.nav-link {
+  color: #f2f2f2 !important;
+  transition: color 0.2s ease-in-out;
+}
+
+.navbar a.nav-link:hover {
+  color: #ffe082 !important; /* soft golden hover */
+}
+
+/* Main Container */
+.container {
+  flex: 1;
+}
+
+/* Movie Card / Table */
+.card {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border: none;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+/* ===== Distinct Table Font ===== */
+.table {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif; /* NEW FONT */
+  font-size: 0.95rem; /* Slightly smaller for compact look */
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+.table thead {
+  background-color: #7f7fd5;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f2f0ff;
+}
+
+/* ===== Buttons (Updated Colors for Show, Edit, Delete) ===== */
+
+/* Show button - soft purple */
+.btn-outline-primary {
+  color: #7f7fd5;
+  border-color: #7f7fd5;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-primary:hover {
+  background-color: #7f7fd5;
+  color: #fff;
+}
+
+/* Edit button - teal accent */
+.btn-outline-warning {
+  color: #2bbbad;
+  border-color: #2bbbad;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-warning:hover {
+  background-color: #2bbbad;
+  color: #fff;
+}
+
+/* Delete button - coral red */
+.btn-outline-danger {
+  color: #e57373;
+  border-color: #e57373;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-danger:hover {
+  background-color: #e57373;
+  color: #fff;
+}
+
+/* New Movie button (filled primary) */
+.btn-primary {
+  background-color: #7f7fd5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #6a67c8;
+}
+
+/* Badges */
+.badge {
+  padding: 0.45em 0.75em;
+  font-size: 0.9em;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  background: linear-gradient(90deg, #7f7fd5 0%, #86a8e7 50%, #91eae4 100%) !important;
+  color: white !important;
+}
+
+footer .text-muted {
+  color: #e0e8f0 !important;
+}
